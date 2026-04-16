@@ -1,0 +1,8 @@
+﻿{
+  "happy_mood": ["happy", "joy", "excited", "glad", "cheerful", "delighted"],
+  "family_people": ["family", "parent", "father", "mother", "child", "daughter", "son", "brother", "sister", "husband", "wife"],
+  "school_learning": ["school", "student", "teacher", "class", "lesson", "study", "learn"],
+  "food_meal": ["food", "meal", "eat", "breakfast", "lunch", "dinner", "fruit", "vegetable"],
+  "sports_activity": ["sport", "play", "exercise", "football", "basketball", "swim", "run"],
+  "nature_travel": ["travel", "trip", "vacation", "beach", "mountain", "park", "tree", "flower"]
+}

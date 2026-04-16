@@ -1,0 +1,105 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "word": "family",
+      "file": "family.png",
+      "ok": true,
+      "sourceTitle": "File:Saami Family 1900.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Saami_Family_1900.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 2,
+      "word": "relative",
+      "file": "relative.png",
+      "ok": true,
+      "sourceTitle": "File:Punica granatum (pomegranate) flower - relative size.jpeg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Punica_granatum_%28pomegranate%29_flower_-_relative_size.jpeg",
+      "rankScore": 34,
+      "error": null
+    },
+    {
+      "id": 3,
+      "word": "relation",
+      "file": "relation.png",
+      "ok": true,
+      "sourceTitle": "File:Supreme Court-The Relation of the Individual to the State-during04.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Supreme_Court-The_Relation_of_the_Individual_to_the_State-during04.jpg",
+      "rankScore": 34,
+      "error": null
+    },
+    {
+      "id": 4,
+      "word": "husband",
+      "file": "husband.png",
+      "ok": true,
+      "sourceTitle": "File:Mausoleum to Husband-Benefactor in Pavlovsk Park 01.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mausoleum_to_Husband-Benefactor_in_Pavlovsk_Park_01.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 5,
+      "word": "wife",
+      "file": "wife.png",
+      "ok": true,
+      "sourceTitle": "File:Why Change Your Wife (1920) - Rosemary Theater, Ocean Park, California.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Why_Change_Your_Wife_%281920%29_-_Rosemary_Theater%2C_Ocean_Park%2C_California.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 6,
+      "word": "father",
+      "file": "father.png",
+      "ok": true,
+      "sourceTitle": "File:Father Collins Park.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Father_Collins_Park.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 7,
+      "word": "mother",
+      "file": "mother.png",
+      "ok": true,
+      "sourceTitle": "File:Mother Ludlam's Cave, Moor Park.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Mother_Ludlam%27s_Cave%2C_Moor_Park.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 8,
+      "word": "parent",
+      "file": "parent.png",
+      "ok": true,
+      "sourceTitle": "File:Visiting parent or well off student^ - geograph.org.uk - 1288957.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Visiting_parent_or_well_off_student%5E_-_geograph.org.uk_-_1288957.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 9,
+      "word": "child",
+      "file": "child.png",
+      "ok": true,
+      "sourceTitle": "File:Mother and child smiling.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mother_and_child_smiling.jpg",
+      "rankScore": 46,
+      "error": null
+    },
+    {
+      "id": 10,
+      "word": "daughter",
+      "file": "daughter.png",
+      "ok": true,
+      "sourceTitle": "File:Smiling mother and daughter in her arms.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Smiling_mother_and_daughter_in_her_arms.jpg",
+      "rankScore": 46,
+      "error": null
+    }
+  ],
+  "failed": []
+}

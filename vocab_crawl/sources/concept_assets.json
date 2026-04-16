@@ -1,0 +1,19 @@
+﻿{
+  "emotion_positive": [
+    {
+      "provider": "iconscout",
+      "type": "direct_image_url",
+      "url": ""
+    }
+  ],
+  "emotion_negative": [],
+  "family_people": [],
+  "school_learning": [],
+  "food_drink": [],
+  "home_life": [],
+  "travel_places": [],
+  "sports_activity": [],
+  "nature_animals": [],
+  "technology_media": [],
+  "generic_cartoon": []
+}

@@ -1,0 +1,6 @@
+.env
+
+# Large local assets (do not push to GitHub)
+assets/vocab.rar
+assets/vocab/
+assets/vocabbackup1/
